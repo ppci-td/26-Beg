@@ -1,3 +1,17 @@
-# Each line calls a generator to produce tests; uncomment to use.
-# tests/gen 1000000000
-# tests/gen 100
+# Casos pequenos aleatórios
+tests/gen -n 5 -mode random 1
+tests/gen -n 10 -mode random 2
+tests/gen -n 50 -mode random 3
+
+# Casos de borda (N = 1 e N = 10000)
+tests/gen -n 1 -mode survive 1
+tests/gen -n 1 -mode erase_last 1
+tests/gen -n 10000 -mode survive 1
+tests/gen -n 10000 -mode survive 2
+tests/gen -n 10000 -mode erase_last 1
+tests/gen -n 10000 -mode exact_zero_middle 1
+tests/gen -n 10000 -mode cap_test 1
+
+# Testes com X pequeno para oscilar bastante
+tests/gen -n 1000 -mode random -max_x 15 1
+tests/gen -n 5000 -mode survive -max_x 30 1

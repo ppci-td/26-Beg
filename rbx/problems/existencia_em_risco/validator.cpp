@@ -1,18 +1,30 @@
 #include "rbx.h"
 #include "testlib.h"
-// A testlib validator. Docs: https://rsalesc.github.io/rbx/setters/testset/
+#include <string>
 
 using namespace std;
 
-int main(int argc, char *argv[]) {
-  registerValidation(argc, argv);
+int main(int argc, char* argv[]) {
+    registerValidation(argc, argv);
+    prepareOpts(argc, argv);
 
-  int MIN_N = getVar<int>("N.min"); // Read from package vars.
-  int MAX_N = getVar<int>("N.max");
+    int N_MIN = getVar<int>("N.min");
+    int N_MAX = getVar<int>("N.max");
+    int X_MIN = getVar<int>("X.min");
+    int X_MAX = getVar<int>("X.max");
 
-  inf.readInt(MIN_N, MAX_N, "A");
-  inf.readSpace();
-  inf.readInt(MIN_N, MAX_N, "B");
-  inf.readEoln();
-  inf.readEof();
+    int n = inf.readInt(N_MIN, N_MAX, "N");
+    inf.readEoln();
+
+    for (int i = 0; i < n; i++) {
+        string op = inf.readToken("[BGD]", "op");
+        if (op == "B" || op == "G") {
+            inf.readSpace();
+            inf.readInt(X_MIN, X_MAX, "X");
+        }
+        inf.readEoln();
+    }
+
+    inf.readEof();
+    return 0;
 }
