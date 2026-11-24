@@ -1,0 +1,22 @@
+%- block legend
+Seja $N = 10M + a$, em que $a$ é o último dígito e $M$ é o resto do número.
+Mover $a$ para a frente de um número de $d$ dígitos dá $a \cdot 10^{d-1} + M$.
+Igualando ao dobro de $N$:
+\[
+a \cdot 10^{d-1} + M = 2(10M + a) \quad\Longleftrightarrow\quad 19M = a\,(10^{d-1} - 2).
+\]
+
+Como $19$ é primo e $1 \le a \le 9$, é preciso que $10^{d-1} \equiv 2 \pmod{19}$.
+Testando as potências de $10$ módulo $19$, isso só acontece para $d - 1 = 17$, ou seja,
+$d = 18$ (o próximo valor passaria de $10^{18}$).
+
+Com $d = 18$, temos
+\[
+N = \frac{a\,(10^{18} - 1)}{19}, \qquad 2 \le a \le 9,
+\]
+e o valor $a = 1$ é descartado por gerar um número com apenas $17$ dígitos.
+Isso dá $8$ respostas válidas, e qualquer uma é aceita, por exemplo
+$N = 105263157894736842$.
+
+Complexidade $O(1)$.
+%- endblock

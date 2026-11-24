@@ -1,0 +1,32 @@
+%- block legend
+A SkyNet domina o mundo, e a Resistência está à beira da extinção. Mas John Connor
+acaba de descobrir uma falha na Matriz da SkyNet: se ele inserir nela um certo número
+$N$, sua presença será apagada de todas as linhas do tempo, e o império
+das máquinas entrará em colapso de uma vez por todas!
+
+Há, porém, um obstáculo. A Matriz só aceita números com uma propriedade muito
+específica: se removermos o dígito menos significativo (o último) de $N$ e o
+colocarmos à esquerda do dígito mais significativo, o número obtido deve ser
+exatamente o dobro de $N$. Por exemplo, aplicando essa operação ao número
+$1234$ obtemos $4123$.
+
+As máquinas estão cada vez mais perto e o tempo está acabando. Ajude John a
+encontrar qualquer inteiro $N$, com $10 \le N \le 10^{18}$, que satisfaça
+essa propriedade.
+%- endblock
+
+%- block input
+Este problema não possui entrada.
+%- endblock
+
+%- block output
+Imprima um único inteiro $N$ ($10 \le N \le 10^{18}$) que satisfaça a propriedade
+descrita, seguido de uma quebra de linha.
+
+Se existir mais de uma resposta válida, qualquer uma será aceita.
+%- endblock
+
+%- block notes
+Se o dígito movido for $0$, ele passa a ser um zero à esquerda e não altera o valor
+do novo número (por exemplo, $120$ vira $012 = 12$).
+%- endblock

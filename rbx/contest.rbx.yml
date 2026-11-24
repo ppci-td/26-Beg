@@ -34,5 +34,7 @@ vars:
   date: "2025-06-21"
 
 problems:
+- short_name: C
+  path: problems/colapso
 - short_name: E
   path: problems/existencia_em_risco
