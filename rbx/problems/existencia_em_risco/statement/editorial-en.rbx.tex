@@ -1,4 +1,9 @@
-%- block legend
-We read the two integers $A$ and $B$ and output their sum $A + B$. The intended
-solution is a direct $O(1)$ computation.
+%- block editorial
+O problema consiste em uma simulação direta dos $N$ eventos, mantendo a taxa de existência inicialmente em $100$ e uma flag booleana \texttt{erased = false}.
+
+A cada evento lido, atualizamos a taxa conforme a regra (\texttt{B} subtrai $X$; \texttt{G} soma $X$ e \texttt{D} dobra o valor, ambos limitados ao teto de $100$ usando $\min$). Se em qualquer momento a taxa ficar menor ou igual a $0$, marcamos \texttt{erased = true}, impedindo que eventos futuros salvem Marty.
+
+Ao final, se \texttt{erased} for verdadeiro, imprimimos \texttt{ERASED}; caso contrário, imprimimos \texttt{BACK TO THE FUTURE} seguido da taxa final.
+
+\textbf{Complexidade:} $\mathcal{O}(N)$ em tempo e $\mathcal{O}(1)$ em memória.
 %- endblock

@@ -22,6 +22,10 @@ solutions:
   outcome: WRONG_ANSWER
 - path: sols/tle-*.*
   outcome: TIME_LIMIT_EXCEEDED
+- path: sols/wa.*
+  outcome: WRONG_ANSWER
+- path: sols/tle.*
+  outcome: TIME_LIMIT_EXCEEDED
 - path: sols/mle-*.*
   outcome: MEMORY_LIMIT_EXCEEDED
 - path: sols/re-*.*
