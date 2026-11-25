@@ -1,4 +1,4 @@
-%- block editorial
+%- block legend
 O problema consiste em uma simulação direta dos $N$ eventos, mantendo a taxa de existência inicialmente em $100$ e uma flag booleana \texttt{erased = false}.
 
 A cada evento lido, atualizamos a taxa conforme a regra (\texttt{B} subtrai $X$; \texttt{G} soma $X$ e \texttt{D} dobra o valor, ambos limitados ao teto de $100$ usando $\min$). Se em qualquer momento a taxa ficar menor ou igual a $0$, marcamos \texttt{erased = true}, impedindo que eventos futuros salvem Marty.
