@@ -4,9 +4,9 @@
 name: "new-contest"
 # Statement languages of the whole contest; problems follow this list.
 # Add one with `rbx lang add <lang>` (the chrome below is shared across languages).
-languages: ["en"]
+languages: ["pt"]
 titles:
-  en: "New contest"
+  pt: "New contest"
 # Task sheet (built with `rbx contest st b`).
 statements:
 - name: "statement-{lang}"
@@ -34,5 +34,13 @@ vars:
   date: "2025-06-21"
 
 problems:
+- short_name: A
+  path: problems/atrito_temporal
 - short_name: E
   path: problems/existencia_em_risco
+- short_name: G
+  path: problems/grandes_momentos
+- short_name: I
+  path: problems/indo_e_voltando
+- short_name: L
+  path: problems/laco_temporal

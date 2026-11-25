@@ -1,0 +1,26 @@
+%- block legend
+Guardar só o ano anterior não basta: depois de desfazer uma viagem, Lia pode
+desfazer outra, e aí precisa do ano de antes da penúltima viagem. O segundo
+exemplo pega quem faz isso.
+
+O que funciona é guardar \textbf{todos} os anos por onde Lia passou e que ainda
+não foram desfeitos, em ordem, numa \textbf{pilha} (pode ser um \texttt{vector}
+ou um vetor comum com um contador de tamanho). No começo, a pilha tem só o ano
+$A$, e o ano atual de Lia é sempre o topo da pilha.
+
+\begin{itemize}
+  \item \texttt{I X}: empilhe $X$.
+  \item \texttt{V K}: o histórico tem $\text{tamanho} - 1$ viagens, então
+    desempilhe $\min(K, \text{tamanho} - 1)$ anos. O ano $A$, que fica no fundo
+    da pilha, nunca sai.
+\end{itemize}
+Depois de cada aperto, imprima o topo.
+
+Cuidado com o $K$, que pode chegar a $10^9$: um laço que roda $K$ vezes
+tentando desempilhar, mesmo quando a pilha já só tem o ano $A$, é lento demais.
+Basta parar quando sobrar só o ano $A$ (ou já calcular o mínimo acima e, num
+vetor com contador, só diminuir o contador).
+
+Cada ano é empilhado uma vez e desempilhado no máximo uma vez, então o total
+de operações é $O(N)$.
+%- endblock

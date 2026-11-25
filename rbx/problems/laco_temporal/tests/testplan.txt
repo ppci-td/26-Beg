@@ -1,0 +1,35 @@
+# Uso do gerador: veja o comentário no topo de tests/gen.cpp.
+
+# Pequenos
+tests/gen --n=1 --type=rand --k=1 p1
+tests/gen --n=1 --type=rand --k=max p2
+tests/gen --n=2 --type=rho --cauda=1 --ciclo=1 --k=max p3
+tests/gen --n=5 --type=rho --cauda=2 --ciclo=3 --k=7 p4
+tests/gen --n=10 --type=rand --k=rand p5
+tests/gen --n=10 --type=rho --cauda=4 --ciclo=5 --k=antes p6
+tests/gen --n=100 --type=rho --cauda=60 --ciclo=7 --k=rand p7
+
+# Funções aleatórias
+tests/gen --n=200000 --type=rand --k=max r1
+tests/gen --n=200000 --type=rand --k=rand r2
+tests/gen --n=1000 --type=rand --k=rand r3
+
+# Cauda longa e ciclo longo
+tests/gen --n=200000 --type=rho --cauda=100000 --ciclo=100000 --k=max c1
+tests/gen --n=200000 --type=rho --cauda=100000 --ciclo=99999 --k=rand c2
+tests/gen --n=200000 --type=rho --cauda=199999 --ciclo=1 --k=max c3
+tests/gen --n=200000 --type=rho --cauda=150000 --ciclo=333 --k=rand c4
+tests/gen --n=200000 --type=rho --cauda=1 --ciclo=199999 --k=max c5
+
+# Ciclo que passa pelo ano 1 (sem cauda)
+tests/gen --n=200000 --type=rho --cauda=0 --ciclo=200000 --k=max s1
+tests/gen --n=200000 --type=rho --cauda=0 --ciclo=1 --k=max s2
+tests/gen --n=200000 --type=rho --cauda=0 --ciclo=77777 --k=rand s3
+
+# Os saltos acabam antes de Lia completar uma volta
+tests/gen --n=200000 --type=rho --cauda=150000 --ciclo=50000 --k=antes a1
+tests/gen --n=200000 --type=rho --cauda=150000 --ciclo=50000 --k=150000 a2
+tests/gen --n=200000 --type=rho --cauda=150000 --ciclo=50000 --k=199999 a3
+tests/gen --n=200000 --type=rho --cauda=150000 --ciclo=50000 --k=200000 a4
+tests/gen --n=200000 --type=rho --cauda=0 --ciclo=200000 --k=199999 a5
+tests/gen --n=200000 --type=rho --cauda=100000 --ciclo=100000 --k=antes a6

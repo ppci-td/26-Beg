@@ -1,0 +1,26 @@
+%- block legend
+O Relógio de Bolso Temporal de Lia caiu no chão e entrou em pane. Agora ele só
+conhece $N$ anos, numerados de $1$ a $N$, e salta sozinho: sempre que Lia está
+no ano $i$, o próximo salto a leva para o ano $p_i$. Pode acontecer de
+$p_i = i$, e então o salto a deixa no mesmo ano.
+
+Lia está no ano $1$ e não consegue desligar o relógio. Os engenheiros da
+agência calcularam que o relógio ainda vai dar exatamente $K$ saltos antes de
+a bateria acabar. Depois do último salto, Lia fica presa no ano em que estiver.
+
+Em que ano Lia vai ficar presa?
+%- endblock
+
+%- block input
+A primeira linha contém dois inteiros $N$ e $K$
+($\VAR{vars.N.min} \leq N \leq \VAR{vars.N.max | sci}$,
+$\VAR{vars.K.min} \leq K \leq \VAR{vars.K.max | sci}$), o número de anos que o
+relógio conhece e o número de saltos.
+
+A segunda linha contém $N$ inteiros $p_1, p_2, \ldots, p_N$
+($1 \leq p_i \leq N$): estando no ano $i$, o relógio salta para o ano $p_i$.
+%- endblock
+
+%- block output
+Imprima uma linha com o ano em que Lia fica presa.
+%- endblock

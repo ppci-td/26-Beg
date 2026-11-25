@@ -1,0 +1,34 @@
+%- block legend
+Como a máquina só vai para o futuro, Bia assiste aos momentos escolhidos em
+ordem cronológica. Então o problema é: escolher o maior número possível de
+intervalos $[s_i, e_i]$ sem nenhum ano em comum. Qualquer escolha assim pode
+ser assistida, basta ir do primeiro ao último.
+
+\textbf{Guloso.} Ordene os momentos pelo ano de \textbf{término} $e_i$. Percorra
+nessa ordem guardando o ano em que terminou o último momento escolhido (no
+começo, $0$). Se o momento atual começa \textbf{depois} desse ano ($s_i > $
+último), escolha-o e atualize o último término para $e_i$.
+
+\textbf{Por que funciona.} Seja $m$ o momento que termina primeiro. Pegue uma
+escolha ótima qualquer e troque o seu primeiro momento por $m$. Como $m$
+termina antes (ou junto) dele, $m$ não tem ano em comum com os outros momentos
+da escolha, e o tamanho não muda. Então existe uma escolha ótima que começa com
+$m$. Depois de escolher $m$, os momentos que têm ano em comum com ele saem, e o
+mesmo argumento vale para o que sobra.
+
+Gulosos que parecem razoáveis mas falham:
+\begin{itemize}
+  \item escolher o momento que \textbf{começa} primeiro: com $[1, 10]$,
+    $[2, 3]$ e $[4, 5]$ ele pega só $[1, 10]$, mas dá para assistir a dois
+    (é o segundo exemplo);
+  \item escolher o momento mais \textbf{curto} primeiro: com $[1, 5]$,
+    $[5, 6]$ e $[6, 10]$ ele pega só $[5, 6]$, mas dá para assistir a
+    $[1, 5]$ e $[6, 10]$.
+\end{itemize}
+
+Cuidado também com os momentos que se encostam: se um termina no ano $5$ e o
+outro começa no ano $5$, os dois têm o ano $5$ em comum, então a comparação é
+$s_i > $ último, e não $s_i \geq $ último.
+
+Complexidade: $O(N \log N)$ por causa da ordenação.
+%- endblock

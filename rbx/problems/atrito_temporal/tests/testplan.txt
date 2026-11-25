@@ -1,0 +1,32 @@
+# Uso do gerador: veja o comentário no topo de tests/gen.cpp.
+
+# Pequenos
+tests/gen --n=1 --q=1 --type=parado p1
+tests/gen --n=1 --q=5 --type=rand --tmax=10 p2
+tests/gen --n=2 --q=4 --type=passado --tmax=10 p3
+tests/gen --n=10 --q=10 --type=rand --tmax=10 p4
+tests/gen --n=50 --q=50 --type=rand --tmax=100 p5
+tests/gen --n=100 --q=100 --type=passado p6
+tests/gen --n=1000 --q=1000 --type=rand p7
+
+# Aleatórios grandes
+tests/gen --n=200000 --q=200000 --type=rand r1
+tests/gen --n=200000 --q=200000 --type=rand --tmax=1 r2
+tests/gen --n=200000 --q=200000 --type=rand --tmax=1000 r3
+tests/gen --n=1000 --q=200000 --type=rand r4
+tests/gen --n=200000 --q=1 --type=rand r5
+
+# Viagens que atravessam quase tudo: derruba O(N * Q)
+tests/gen --n=200000 --q=200000 --type=longas l1
+tests/gen --n=200000 --q=200000 --type=longas --tmax=0 l2
+tests/gen --n=200000 --q=200000 --type=esparso l3
+
+# Só viagens para o passado
+tests/gen --n=200000 --q=200000 --type=passado s1
+
+# Somas que não cabem em int
+tests/gen --n=200000 --q=200000 --type=maximo m1
+tests/gen --n=3000 --q=3000 --type=maximo m2
+
+# a = b
+tests/gen --n=200000 --q=200000 --type=parado e1
