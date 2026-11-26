@@ -1,0 +1,56 @@
+%- block legend
+Theo é um jovem viajante do tempo que estava visitando Marmotópolis, uma pequena
+cidade famosa por seu tradicional Festival da Marmota. Tudo parecia normal, até que,
+certa manhã, ele acordou às $6$ horas com o mesmo despertador tocando exatamente a
+mesma música do dia anterior.
+
+Confuso, Theo percebeu que estava preso em um loop temporal: todos os dias eram
+exatamente iguais! Inspirado por uma antiga história sobre um jornalista que viveu
+repetidamente o Dia da Marmota, ele decidiu encontrar uma maneira de quebrar esse
+misterioso feitiço.
+
+Depois de algumas tentativas, Theo descobriu que precisava acumular pelo menos
+$100$ pontos de bondade ajudando os moradores da cidade. A cada repetição do dia, ele
+pode realizar boas ações e receber uma determinada quantidade de pontos.
+
+No início, Theo possui $0$ pontos. Ao final de cada repetição, sua pontuação é
+atualizada de acordo com as boas ações realizadas. Assim que alcançar ou
+ultrapassar $100$ pontos, o feitiço será quebrado e ele finalmente poderá acordar
+em um novo dia!
+
+Sua tarefa é ajudar Theo a descobrir em qual repetição do dia ele conseguirá
+escapar do loop temporal. Caso não consiga acumular pontos suficientes após todas
+as repetições disponíveis, ele continuará preso para sempre!
+%- endblock
+
+%- block input
+A primeira linha contém um inteiro $N$ ($1 \le N \le 10^4$), representando a
+quantidade máxima de repetições do dia que Theo conseguirá realizar.
+
+A segunda linha contém $N$ números inteiros $P_i$ ($0 \le P_i \le 100$),
+representando a quantidade de pontos de bondade conquistados por Theo em cada
+repetição.
+%- endblock
+
+%- block output
+A saída deve consistir de apenas um número inteiro, representando o número da
+repetição em que Theo conseguiu quebrar o ciclo temporal.
+
+Caso Theo não consiga acumular pelo menos $100$ pontos após todas as repetições,
+imprima \texttt{LOOP INFINITO}.
+%- endblock
+
+%- block explanation_0
+Neste exemplo Theo acumula $10$, $30$, $45$, $75$ e finalmente $100$ pontos
+na quinta repetição.
+%- endblock
+
+%- block explanation_1
+Neste exemplo após quatro repetições, Theo possui apenas $75$ pontos e
+continua preso no mesmo dia.
+%- endblock
+
+%- block explanation_2
+Neste exemplo Theo alcança $110$ pontos na segunda repetição, conseguindo
+finalmente escapar do loop temporal.
+%- endblock

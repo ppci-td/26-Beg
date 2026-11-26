@@ -44,6 +44,8 @@ problems:
   path: problems/grandes_momentos
 - short_name: I
   path: problems/indo_e_voltando
+- short_name: J
+  path: problems/jovem
 - short_name: K
   path: problems/kurt
 - short_name: L

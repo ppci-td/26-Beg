@@ -1,0 +1,13 @@
+%- block legend
+Basta simular os dias. Mantemos a pontuação acumulada e, a cada repetição $i$,
+somamos $P_i$. A primeira repetição em que a pontuação chega a $100$ ou mais é a
+resposta. Se isso nunca acontecer, imprimimos \texttt{LOOP INFINITO}.
+
+A complexidade é $O(N)$. A pontuação máxima possível é $10^4 \cdot 100 = 10^6$,
+então cabe em um inteiro de $32$ bits.
+
+Dois cuidados: a comparação deve ser \emph{maior ou igual} a $100$ (como no primeiro
+exemplo, em que Theo chega a exatamente $100$), e a resposta é a \emph{primeira}
+repetição que atinge $100$, não a última.
+
+%- endblock
