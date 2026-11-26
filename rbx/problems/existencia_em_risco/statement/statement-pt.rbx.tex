@@ -1,0 +1,38 @@
+%- block legend
+Após viajar acidentalmente para o ano de 1955 a bordo do DeLorean, Marty McFly acabou interferindo no primeiro encontro de seus pais. Como consequência desse paradoxo temporal, ele e seus irmãos estão lentamente desaparecendo de uma fotografia de família --- e da própria história.
+
+No início do baile \textit{Encanto Submarino}, a \textbf{taxa de existência} de Marty é de exatamente $100\%$. Durante a noite, uma sequência de $N$ eventos acontece, alterando o rumo do romance de seus pais e fazendo essa taxa oscilar:
+
+\begin{itemize}
+    \item \texttt{B X} --- Biff Tannen atrapalha o casal, \textbf{diminuindo} a
+        taxa de existência em $X$ pontos percentuais.
+    \item \texttt{G X} --- George McFly toma uma atitude corajosa,
+        \textbf{aumentando} a taxa de existência em $X$ pontos percentuais.
+    \item \texttt{D} --- Marty faz um solo de guitarra no palco, \textbf{dobrando} a taxa de existência atual.
+\end{itemize}
+
+As regras da linha do tempo são rígidas:
+\begin{enumerate}
+    \item A taxa de existência \textbf{nunca pode ultrapassar $100\%$}. Se algum evento fizer o valor passar de $100$, ele é imediatamente limitado a $100$.
+    \item Se, em \textbf{qualquer momento}, a taxa de existência atingir $0\%$ ou menos, o paradoxo se torna irreversível e Marty é apagado da história.
+\end{enumerate}
+
+Dada a lista de eventos em ordem cronológica, sua tarefa é determinar se Marty sobreviveu ao baile (e com qual taxa de existência terminou) ou se ele foi apagado da linha do tempo.
+%- endblock
+
+%- block input
+A primeira linha contém um único inteiro $N$ ($\VAR{vars.N.min} \le N \le \VAR{vars.N.max}$), indicando a quantidade de eventos ocorridos durante o baile.
+
+As próximas $N$ linhas descrevem os eventos em ordem cronológica. Cada linha contém um dos seguintes formatos:
+\begin{itemize}
+    \item \texttt{B X} ($\VAR{vars.X.min} \le X \le \VAR{vars.X.max | sci}$)
+    \item \texttt{G X} ($\VAR{vars.X.min} \le X \le \VAR{vars.X.max | sci}$)
+    \item \texttt{D}
+\end{itemize}
+%- endblock
+
+%- block output
+Se a taxa de existência atingir $0\%$ ou menos em qualquer momento, imprima uma única linha contendo \texttt{ERASED}.
+
+Caso contrário, imprima uma única linha contendo \texttt{BACK TO THE FUTURE}, seguido de um espaço e um número inteiro representando a taxa de existência final de Marty.
+%- endblock

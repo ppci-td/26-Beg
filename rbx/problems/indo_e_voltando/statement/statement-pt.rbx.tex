@@ -1,0 +1,39 @@
+%- block legend
+Lia é estagiária da Agência de Viagens no Tempo e está testando o novo Relógio
+de Bolso Temporal. O relógio tem dois botões:
+
+\begin{itemize}
+  \item \textbf{Ir}: leva Lia para um ano $X$ qualquer. Isso conta como uma
+    viagem, mesmo que $X$ seja o ano em que ela já está.
+  \item \textbf{Voltar}: desfaz as $K$ viagens mais recentes que ainda não
+    foram desfeitas, levando Lia de volta ao ano em que ela estava antes delas.
+\end{itemize}
+
+O relógio guarda um histórico das viagens. Uma viagem desfeita sai do histórico
+e não pode ser refeita (mas Lia pode, claro, fazer viagens novas). Se Lia pedir
+para desfazer mais viagens do que há no histórico, o relógio desfaz todas e
+Lia volta ao ano em que começou.
+
+Lia começa no ano $A$ e aperta os botões $N$ vezes. Depois de cada aperto, em
+que ano ela está?
+%- endblock
+
+%- block input
+A primeira linha contém dois inteiros $N$ e $A$
+($\VAR{vars.N.min} \leq N \leq \VAR{vars.N.max | sci}$,
+$\VAR{vars.ANO.min} \leq A \leq \VAR{vars.ANO.max | sci}$), o número de apertos
+e o ano em que Lia começa.
+
+Cada uma das $N$ linhas seguintes descreve um aperto, em um dos formatos:
+\begin{itemize}
+  \item \texttt{I X}: Lia viaja para o ano $X$
+    ($\VAR{vars.ANO.min} \leq X \leq \VAR{vars.ANO.max | sci}$);
+  \item \texttt{V K}: Lia desfaz as $K$ viagens mais recentes do histórico
+    ($\VAR{vars.K.min} \leq K \leq \VAR{vars.K.max | sci}$).
+\end{itemize}
+%- endblock
+
+%- block output
+Imprima $N$ linhas. A $i$-ésima linha deve conter o ano em que Lia está logo
+depois do $i$-ésimo aperto.
+%- endblock

@@ -1,0 +1,32 @@
+%- block legend
+A Cronovia é a estrada por onde as máquinas do tempo passam. Ela atravessa os
+$N$ anos do Arquivo Histórico, numerados de $1$ a $N$. Cada ano $i$ tem um
+\textbf{atrito temporal} $t_i$: a quantidade de energia que uma máquina gasta
+para atravessar esse ano.
+
+Uma viagem do ano $a$ para o ano $b$ atravessa todos os anos entre $a$ e $b$,
+incluindo os dois. Tanto faz se a viagem é para o futuro ($a < b$) ou para o
+passado ($a > b$): a energia gasta é a soma dos atritos de todos os anos
+atravessados. Se $a = b$, a máquina gasta só o atrito do próprio ano $a$.
+
+A agência TempoTur tem $Q$ viagens agendadas e precisa saber quanta energia
+cada uma delas vai gastar.
+%- endblock
+
+%- block input
+A primeira linha contém dois inteiros $N$ e $Q$
+($\VAR{vars.N.min} \leq N \leq \VAR{vars.N.max | sci}$,
+$\VAR{vars.Q.min} \leq Q \leq \VAR{vars.Q.max | sci}$), o número de anos e o
+número de viagens.
+
+A segunda linha contém $N$ inteiros $t_1, t_2, \ldots, t_N$
+($\VAR{vars.T.min} \leq t_i \leq \VAR{vars.T.max | sci}$), os atritos dos anos.
+
+Cada uma das $Q$ linhas seguintes contém dois inteiros $a$ e $b$
+($1 \leq a, b \leq N$): uma viagem do ano $a$ para o ano $b$.
+%- endblock
+
+%- block output
+Para cada viagem, na ordem da entrada, imprima uma linha com a energia que ela
+gasta.
+%- endblock

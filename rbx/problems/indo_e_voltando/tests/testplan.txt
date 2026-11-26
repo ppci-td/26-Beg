@@ -1,0 +1,27 @@
+# Uso do gerador: veja o comentário no topo de tests/gen.cpp.
+
+# Pequenos
+tests/gen --n=1 --type=rand --amax=10 --kmax=3 p1
+tests/gen --n=1 --type=enorme --amax=10 p2
+tests/gen --n=10 --type=rand --amax=5 --kmax=3 p3
+tests/gen --n=20 --type=empilha --amax=100 p4
+tests/gen --n=20 --type=profundo --amax=100 p5
+tests/gen --n=50 --type=rand --amax=3 --kmax=4 --pi=60 p6
+tests/gen --n=1000 --type=rand --kmax=5 --pi=60 p7
+
+# Aleatórios grandes
+tests/gen --n=200000 --type=rand r1
+tests/gen --n=200000 --type=rand --kmax=1 r2
+tests/gen --n=200000 --type=rand --kmax=3 --pi=60 r3
+tests/gen --n=200000 --type=rand --kmax=100 --pi=90 r4
+tests/gen --n=200000 --type=rand --amax=2 --kmax=2 --pi=55 r5
+tests/gen --n=200000 --type=rand --pi=100 r6
+tests/gen --n=200000 --type=rand --pi=0 r7
+
+# Muitas voltas seguidas
+tests/gen --n=200000 --type=empilha e1
+tests/gen --n=200000 --type=profundo f1
+
+# K = 10^9
+tests/gen --n=200000 --type=enorme k1
+tests/gen --n=200000 --type=enorme --pi=95 k2

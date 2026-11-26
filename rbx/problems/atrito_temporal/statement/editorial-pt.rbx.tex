@@ -1,0 +1,24 @@
+%- block legend
+Primeiro, a direção da viagem não importa: uma viagem de $a$ para $b$ atravessa
+os mesmos anos que uma viagem de $b$ para $a$. Então tomamos
+$l = \min(a, b)$ e $r = \max(a, b)$ e queremos $t_l + t_{l+1} + \cdots + t_r$.
+
+Somar ano a ano em cada viagem custa até $N$ operações por viagem, ou seja,
+$N \cdot Q = 4 \cdot 10^{10}$ operações no pior caso, o que é lento demais.
+
+A ideia é calcular as \textbf{somas de prefixo} uma única vez:
+$S_0 = 0$ e $S_i = S_{i-1} + t_i$, ou seja, $S_i$ é a soma dos atritos dos anos
+$1$ a $i$. A soma de $t_l$ até $t_r$ é a soma de $1$ a $r$ menos a soma de $1$
+a $l - 1$:
+\[
+  t_l + t_{l+1} + \cdots + t_r = S_r - S_{l-1}.
+\]
+Cada viagem passa a ser respondida com uma subtração.
+
+Cuidado com o tamanho dos números: uma viagem pode gastar até
+$2 \cdot 10^5 \cdot 10^9 = 2 \cdot 10^{14}$, que não cabe em \texttt{int}. As
+somas de prefixo precisam ser \texttt{long long}. O segundo exemplo pega quem
+esquece disso.
+
+Complexidade total: $O(N + Q)$.
+%- endblock

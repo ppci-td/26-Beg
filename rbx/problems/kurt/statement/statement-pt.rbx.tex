@@ -1,0 +1,57 @@
+%- block legend
+Kurt, um viajante temporal, descobre que uma criatura chamada
+Devorador de Instantes está apagando momentos da existência. Para escapar,
+ele precisa consultar o arquivo temporal, organizado como uma matriz com
+$N$ linhas e $M$ colunas: cada linha é um corredor de acesso a uma realidade
+diferente, e cada coluna é um instante disponível.
+
+Cada instante possui um código temporal único. Os códigos estão em ordem
+crescente dentro de cada linha, e o primeiro código de cada linha é maior que o
+último código da linha anterior. Ou seja, lendo a matriz linha por linha, da
+esquerda para a direita, os códigos aparecem em ordem estritamente crescente.
+
+Kurt recebe $Q$ códigos de destinos desejados. Para cada código $x$, ele deve
+encontrar o primeiro instante disponível cujo código seja maior ou igual a $x$,
+isto é, o instante de menor código entre todos os que satisfazem essa condição.
+Mas nem todos os destinos ainda existem: se nenhum instante tem código maior ou
+igual a $x$, Kurt terá alcançado o fim do tempo!
+%- endblock
+
+%- block input
+A primeira linha contém três inteiros $N$, $M$ e $Q$
+($1 \le N, M$; $N \cdot M \le 10^6$; $1 \le Q \le 2 \cdot 10^5$): o número de
+linhas e de colunas da matriz e o número de consultas.
+
+Cada uma das próximas $N$ linhas contém $M$ inteiros $a_{i,1}, \ldots, a_{i,M}$
+($1 \le a_{i,j} \le 10^9$), os códigos temporais da linha $i$. Os códigos estão em
+ordem estritamente crescente dentro de cada linha, e $a_{i,1} > a_{i-1,M}$ para
+$2 \le i \le N$.
+
+A última linha contém $Q$ inteiros $x_1, \ldots, x_Q$ ($1 \le x_k \le 10^9$), os
+códigos desejados.
+%- endblock
+
+%- block output
+Para cada consulta, na ordem em que aparecem na entrada, imprima uma linha com a
+resposta.
+
+Se existir algum instante com código maior ou igual a $x$, imprima dois inteiros
+$i$ e $j$: a linha e a coluna (contadas a partir de $1$) do primeiro instante
+disponível cujo código seja maior ou igual a $x$.
+
+Caso contrário, imprima \texttt{FIM DO TEMPO}.
+%- endblock
+
+%- block explanation_0
+Neste exemplo a matriz tem $3$ linhas e $4$ colunas. Para $x = 1$ e
+$x = 3$, esses códigos existem, nas posições $(1,1)$ e $(1,2)$. Não existe código
+$8$, e o menor código maior que $8$ é o $10$, na posição $(2,1)$, que está na linha
+seguinte. Para $x = 13$, a resposta é o código $16$, em $(2,3)$. O código $60$
+existe em $(3,4)$, e nenhum código é maior ou igual a $61$, então Kurt alcança o
+fim do tempo.
+%- endblock
+
+%- block explanation_1
+Neste exemplo a matriz tem um único instante, com código $5$. A consulta
+$5$ o encontra em $(1,1)$, e a consulta $6$ chega ao fim do tempo.
+%- endblock

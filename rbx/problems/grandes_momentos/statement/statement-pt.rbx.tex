@@ -1,0 +1,32 @@
+%- block legend
+Bia ganhou de aniversário uma máquina do tempo de segunda mão. Ela tem um
+defeito: só viaja para o futuro. Mesmo assim, Bia quer usá-la para assistir de
+perto aos grandes momentos da história.
+
+Ela fez uma lista com $N$ grandes momentos. O momento $i$ começa no ano $s_i$ e
+termina no ano $e_i$. Para assistir a um momento, Bia precisa estar lá do
+começo ao fim, ou seja, em todos os anos de $s_i$ até $e_i$. Bia não consegue
+estar em dois lugares ao mesmo tempo, então ela não pode assistir a dois
+momentos que tenham algum ano em comum.
+
+Quando um momento termina, a máquina pode levar Bia instantaneamente para
+qualquer ano do futuro, mas nunca para o passado. Bia começa no ano $0$, antes
+de todos os momentos da lista.
+
+Qual é o maior número de momentos da lista a que Bia consegue assistir?
+%- endblock
+
+%- block input
+A primeira linha contém um inteiro $N$
+($\VAR{vars.N.min} \leq N \leq \VAR{vars.N.max | sci}$), o número de momentos
+da lista.
+
+Cada uma das $N$ linhas seguintes contém dois inteiros $s_i$ e $e_i$
+($\VAR{vars.ANO.min} \leq s_i \leq e_i \leq \VAR{vars.ANO.max | sci}$), os anos
+de início e de fim do momento $i$. Os momentos não estão em nenhuma ordem
+especial.
+%- endblock
+
+%- block output
+Imprima uma linha com o maior número de momentos a que Bia consegue assistir.
+%- endblock

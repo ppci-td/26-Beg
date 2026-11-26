@@ -2,9 +2,9 @@
 name: colapso
 timeLimit: 1000 # ms
 memoryLimit: 256 # MiB
-languages: [en]   # Statement languages. Add one with `rbx lang add <lang>`.
+languages: [pt]   # Statement languages. Add one with `rbx lang add <lang>`.
 titles:
-  en: Colapso Temporal
+  pt: Colapso Temporal
 checker: {path: checker.cpp}   # Download others from testlib with `rbx download checker`
 validator: {path: validator.cpp}
 testcases:

@@ -1,0 +1,38 @@
+%- block legend
+Simular os $K$ saltos um por um é lento demais, porque $K$ chega a $10^{18}$.
+Também não cabe em \texttt{int}: use \texttt{long long}.
+
+\textbf{A observação.} O relógio só conhece $N$ anos, então em no máximo $N$
+saltos Lia passa por um ano em que já esteve. A partir daí, como o próximo ano
+depende só do ano atual, ela repete para sempre o mesmo caminho: entrou num
+\textbf{laço}. O trajeto tem o formato da letra $\rho$: uma \textbf{cauda} de
+anos visitados uma vez só, seguida de um \textbf{ciclo}. No primeiro exemplo,
+a cauda é $1 \to 3 \to 5$ e o ciclo é $4 \to 2 \to 6 \to 4$.
+
+\textbf{O algoritmo.} Simule os saltos guardando, num vetor \texttt{quando},
+o número do salto em que Lia chegou a cada ano (comece com $-1$ em todos).
+Pare quando os saltos acabarem ou quando Lia chegar a um ano $v$ que já tem
+\texttt{quando[v]} preenchido, depois de $t$ saltos.
+\begin{itemize}
+  \item Se os saltos acabaram, a resposta é o ano atual.
+  \item Senão, o ciclo tem tamanho $c = t - \texttt{quando}[v]$: a cada $c$
+    saltos Lia volta ao ano $v$. Faltam $K - t$ saltos, e só o resto
+    $r = (K - t) \bmod c$ importa. Dê mais $r$ saltos a partir de $v$.
+\end{itemize}
+São no máximo $N$ saltos na primeira parte e menos de $c \leq N$ na segunda.
+
+\textbf{Erros comuns.}
+\begin{itemize}
+  \item Supor que o ciclo começa no ano $1$ e responder com
+    $K \bmod c$ saltos a partir do ano $1$. Isso esquece a cauda e erra o
+    primeiro exemplo.
+  \item Esquecer que os saltos podem acabar antes de Lia entrar no ciclo.
+    Nesse caso $K - t$ é negativo.
+\end{itemize}
+
+Uma alternativa é o \textit{binary lifting}: guardar para onde Lia vai depois
+de $2^j$ saltos a partir de cada ano, para $j = 0, 1, \ldots, 59$, e montar $K$
+pela sua representação binária, em $O(N \log K)$.
+
+Complexidade: $O(N)$.
+%- endblock

@@ -1,0 +1,21 @@
+%- block legend
+Lendo a matriz linha por linha, os $N \cdot M$ códigos formam uma sequência
+estritamente crescente. A posição $k$ ($0 \le k < N \cdot M$) dessa sequência
+corresponde à linha $\lfloor k / M \rfloor + 1$ e à coluna $(k \bmod M) + 1$.
+
+Cada consulta pede o primeiro elemento da sequência que seja maior ou igual a $x$,
+que é uma busca binária (\texttt{lower\_bound}). Se a busca terminar depois do
+último elemento, a resposta é FIM DO TEMPO. Caso contrário, convertemos a
+posição encontrada em linha e coluna pela fórmula acima.
+
+A complexidade é $O(N \cdot M + Q \log(N \cdot M))$. Percorrer a matriz inteira a
+cada consulta custaria $O(Q \cdot N \cdot M)$, cerca de $2 \cdot 10^{11}$ operações
+no pior caso.
+
+Uma alternativa também correta é fazer a busca em duas etapas: primeiro achar a
+linha pela busca binária sobre os últimos elementos de cada linha, e depois buscar
+dentro dela. Um erro comum é escolher a linha pelo \emph{primeiro} elemento e
+procurar só nela, esquecendo que, se $x$ é maior que todos os códigos dessa linha,
+a resposta é o primeiro elemento da linha seguinte (como $x = 8$ no primeiro
+exemplo).
+%- endblock
