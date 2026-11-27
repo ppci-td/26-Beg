@@ -38,6 +38,14 @@ problems:
   path: problems/colapso
 - short_name: A
   path: problems/atrito_temporal
+- short_name: B
+  path: problems/bacia
+- short_name: F
+  path: problems/calendario
+- short_name: D
+  path: problems/DeLorean
+- short_name: H
+  path: problems/haquantotempo
 - short_name: E
   path: problems/existencia_em_risco
 - short_name: G
@@ -50,3 +58,5 @@ problems:
   path: problems/kurt
 - short_name: L
   path: problems/laco_temporal
+- short_name: M
+  path: problems/mudanca

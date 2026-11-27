@@ -1,0 +1,21 @@
+%- block legend
+Marty precisa viajar entre dois anos diferentes, mas o DeLorean possui combustível suficiente apenas para atravessar uma quantidade limitada de anos.
+
+O carro consome 1 litro de combustível para atravessar cada ano. Dados o ano atual $A$, o ano de destino $D$ e a quantidade de combustível restante $C$, determine se Marty consegue chegar ao destino.
+%- endblock
+
+%- block input
+A entrada consiste em uma única linha contendo três inteiros naturais $A$, $D$ e $C$ ($0 \leq A, D, C \leq 10000$), representando, respectivamente, o ano atual, o ano de destino e a quantidade de combustível restante, em litros.
+%- endblock
+
+%- block output
+Imprima \texttt{Sim} caso Marty consiga chegar ao ano de destino com o combustível disponível. Caso contrário, imprima \texttt{Nao}.
+%- endblock
+
+%- block editorial
+A quantidade de anos que Marty precisa atravessar é a diferença absoluta entre o ano atual e o ano de destino, isto é, $|A-D|$.
+
+Se essa diferença for menor ou igual à quantidade de combustível disponível, a viagem será possível. Caso contrário, não será.
+
+Portanto, basta verificar se $|A-D| \leq C$.
+%- endblock

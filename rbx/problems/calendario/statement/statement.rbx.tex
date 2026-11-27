@@ -1,0 +1,34 @@
+
+%- block legend
+Kurt chega a uma data histórica, mas sua máquina do tempo ainda precisa de algumas atualizações de drivers para conhecer automaticamente certas informações e se autorregular.
+
+Para regular a máquina, Kurt precisa informar se o ano em que está é bissexto ou não, permitindo que ela ajuste corretamente o calendário de acordo com o número de dias do ano.
+
+Para determinar se um ano é bissexto, existem duas regras principais:
+
+1. Se o ano terminar em 00, ele precisa ser divisível por 400 para ser considerado bissexto.
+
+2. Caso o ano não termine em 00, ele precisa ser divisível por 4 para ser considerado bissexto.
+
+Dado o ano atual $A$, determine se ele é bissexto.
+%- endblock
+
+%- block input
+A entrada consiste em uma única linha contendo um inteiro natural $A$ ($0 \leq A \leq 10000$), representando o ano atual.
+%- endblock
+
+%- block output
+Imprima \texttt{Sim} caso o ano seja bissexto. Caso contrário, imprima \texttt{Nao}.
+%- endblock
+
+%- block editorial
+Se o ano terminar em 00, ele será bissexto somente quando for divisível por 400.
+
+Caso contrário, será bissexto se for divisível por 4.
+
+Assim, podemos verificar:
+
+- Se $A \bmod 100 = 0$, então o ano é bissexto se $A \bmod 400 = 0$.
+- Caso contrário, o ano é bissexto se $A \bmod 4 = 0$.
+%- endblock
+
