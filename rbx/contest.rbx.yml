@@ -41,7 +41,7 @@ problems:
 - short_name: C
   path: problems/colapso
 - short_name: D
-  path: problems/DeLorean
+  path: problems/delorean2
 - short_name: E
   path: problems/existencia_em_risco
 #- short_name: F
