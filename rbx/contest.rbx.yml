@@ -34,22 +34,22 @@ vars:
   date: "2025-06-21"
 
 problems:
-- short_name: C
-  path: problems/colapso
 - short_name: A
   path: problems/atrito_temporal
 - short_name: B
-  path: problems/bacia
-- short_name: F
-  path: problems/calendario
+  path: problems/bacia2
+- short_name: C
+  path: problems/colapso
 - short_name: D
   path: problems/DeLorean
-- short_name: H
-  path: problems/haquantotempo
 - short_name: E
   path: problems/existencia_em_risco
+#- short_name: F
+#  path: problems/calendario
 - short_name: G
   path: problems/grandes_momentos
+#- short_name: H
+#  path: problems/haquantotempo
 - short_name: I
   path: problems/indo_e_voltando
 - short_name: J
@@ -58,5 +58,5 @@ problems:
   path: problems/kurt
 - short_name: L
   path: problems/laco_temporal
-- short_name: M
-  path: problems/mudanca
+#- short_name: M
+#  path: problems/mudanca
