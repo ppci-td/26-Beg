@@ -48,8 +48,8 @@ problems:
   path: problems/calendario2
 - short_name: G
   path: problems/grandes_momentos
-#- short_name: H
-#  path: problems/haquantotempo
+- short_name: H
+  path: problems/haquantotempo2
 - short_name: I
   path: problems/indo_e_voltando
 - short_name: J
