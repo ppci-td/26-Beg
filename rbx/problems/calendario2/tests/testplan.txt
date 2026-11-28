@@ -10,3 +10,5 @@ tests/gen 100000000540
 tests/gen 100654645
 tests/gen 10000040000
 tests/gen 100432
+tests/gen M
+tests/gen m
