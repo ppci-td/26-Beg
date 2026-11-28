@@ -10,3 +10,7 @@ tests/gen 139231321
 tests/gen 9138921sa38913
 tests/gen 1392313d12321
 tests/gen 91389213891dsa
+tests/gen -1
+tests/gen -2
+tests/gen -3
+tests/gen -4
