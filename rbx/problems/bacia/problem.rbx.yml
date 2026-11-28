@@ -18,16 +18,12 @@ testcases:
   generatorScript:
     path: testplan/random.txt
 
-- name: program-random
-  generatorScript:
-    path: testplan/random.py
-
 solutions:
 - path: sols/main.cpp
   outcome: ACCEPTED
 - path: sols/ac-*.*
   outcome: ACCEPTED
-- path: sols/wa.cpp
+- path: sols/wa-*
   outcome: WRONG_ANSWER
 - path: sols/tle.cpp
   outcome: TIME_LIMIT_EXCEEDED

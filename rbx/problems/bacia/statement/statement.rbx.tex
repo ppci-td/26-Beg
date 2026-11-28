@@ -1,6 +1,5 @@
 %- block legend
 Kurt, um viajante do tempo fascinado por criaturas extintas, visita o período Cretáceo para observar os animais que habitavam a Terra.
-
 Durante uma exploração, ele encontra um lago e decide pescar para registrar a fauna daquele período. Ao medir os peixes, percebe que seus comprimentos dependem da profundidade em que vivem.
 
 Kurt divide o lago em três regiões:
@@ -14,15 +13,20 @@ Após algumas observações, Kurt identifica os seguintes padrões:
 
 \begin{itemize}
     \item Nas águas rasas, os peixes começam com 3 metros e aumentam 1 metro a cada metro de profundidade.
-    \item Nas águas intermediárias, os comprimentos seguem a sequência de Fibonacci, começando por 1 e 1.
-    \item Nas águas profundas, os comprimentos correspondem aos números primos em ordem crescente, começando por 2.
+    \item Nas águas intermediárias (a partir de 7 metros de profundidade), os
+    comprimentos seguem a sequência de Fibonacci a partir de 1 (isto é, a
+            sequência 1, 1, 2, 3, 5, ..., em que cada valor é a soma dos dois
+            anteriores).
+    \item Nas águas profundas (a partir de 14 metros de profundidade), os
+    comprimentos correspondem aos números primos em ordem crescente, começando
+    por 2.
 \end{itemize}
 
 Dada uma profundidade, determine o comprimento do peixe encontrado por Kurt.
 %- endblock
 
 %- block input
-A entrada contém um único inteiro $P$, representando a profundidade em metros.
+A entrada contém um único inteiro $P$ ($0 \leq P \leq 21$), representando a profundidade em metros.
 %- endblock
 
 %- block output

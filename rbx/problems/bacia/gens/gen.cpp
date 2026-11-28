@@ -4,9 +4,7 @@ using namespace std;
 int main(int argc, char *argv[]) {
     registerGen(argc, argv, 1);
 
-    int P = rnd.next(0, 21);
-
-    cout << P << '\n';
+    cout << opt<int>(1) << '\n';
 
     return 0;
 }
