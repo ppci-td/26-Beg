@@ -1,0 +1,12 @@
+%- block legend
+Se o ano terminar em 00, ele será bissexto somente quando for divisível por 400.
+
+Caso contrário, será bissexto se for divisível por 4.
+
+Assim, podemos verificar:
+
+- Se $A \bmod 100 = 0$, então o ano é bissexto se $A \bmod 400 = 0$.
+- Caso contrário, o ano é bissexto se $A \bmod 4 = 0$.
+
+Complexidade: $O(1)$
+%- endblock

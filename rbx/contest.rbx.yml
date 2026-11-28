@@ -44,8 +44,8 @@ problems:
   path: problems/delorean2
 - short_name: E
   path: problems/existencia_em_risco
-#- short_name: F
-#  path: problems/calendario
+- short_name: F
+  path: problems/calendario2
 - short_name: G
   path: problems/grandes_momentos
 #- short_name: H
