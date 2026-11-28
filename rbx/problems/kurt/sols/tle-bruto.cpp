@@ -16,8 +16,8 @@ void solve(){
         for (ll k = 0; k < (ll)a.size(); k++) {
             if (a[k] >= x) { idx = k; break; }
         }
-        if (idx == -1) out += "FIM DO TEMPO";
-        else out += to_string(idx / m + 1) + " " + to_string(idx % m + 1);
+        if (idx == -1) out += "FIM DO TEMPO\n";
+        else out += to_string(idx / m + 1) + " " + to_string(idx % m + 1) + "\n";
     }
     cout << out << endl;
 }

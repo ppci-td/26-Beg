@@ -15,9 +15,9 @@ void solve(){
         cin >> x;
         ll idx = upper_bound(a.begin(), a.end(), x) - a.begin();
         if (idx == (ll)a.size()) {
-            out += "FIM DO TEMPO";
+            out += "FIM DO TEMPO\n";
         } else {
-            out += to_string(idx / m + 1) + " " + to_string(idx % m + 1);
+            out += to_string(idx / m + 1) + " " + to_string(idx % m + 1) + "\n";
         }
     }
     cout << out << endl;
