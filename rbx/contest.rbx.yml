@@ -58,5 +58,5 @@ problems:
   path: problems/kurt
 - short_name: L
   path: problems/laco_temporal
-#- short_name: M
-#  path: problems/mudanca
+- short_name: M
+  path: problems/mudanca2
