@@ -176,7 +176,7 @@ std::optional<std::string> getStringVar(std::string name) {
 
 std::optional<int64_t> getIntVar(std::string name) {
   if (name == "N.max") {
-    return static_cast<int64_t>(1000000000);
+    return static_cast<int64_t>(1000);
   }
   if (name == "N.min") {
     return static_cast<int64_t>(1);

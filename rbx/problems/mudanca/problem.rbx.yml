@@ -27,7 +27,7 @@ solutions:
   outcome: ACCEPTED
 - path: sols/ac-*.*
   outcome: ACCEPTED
-- path: sols/wa.cpp
+- path: sols/wa-*.*
   outcome: WRONG_ANSWER
 - path: sols/tle.cpp
   outcome: TIME_LIMIT_EXCEEDED
@@ -49,6 +49,5 @@ vars:
   author: Gabriel Marini
   N:
     min: 1
-    max: 1000000000
-
+    max: 1000
 
