@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://rsalesc.github.io/rbx-schemas/2.6/Package.json
 name: kurt
-timeLimit: 1000 # ms
+timeLimit: 2000 # ms
 memoryLimit: 256 # MiB
 languages: [pt]   # Statement languages. Add one with `rbx lang add <lang>`.
 titles:
