@@ -1,12 +1,12 @@
 ---
 # yaml-language-server: $schema=https://rsalesc.github.io/rbx-schemas/2.6/Contest.json
 # Add problems by running `rbx contest add`
-name: "new-contest"
+name: "ix-beginner"
 # Statement languages of the whole contest; problems follow this list.
 # Add one with `rbx lang add <lang>` (the chrome below is shared across languages).
 languages: ["pt"]
 titles:
-  pt: "New contest"
+  pt: "IX Maratona PPCI de Programação - Beginner"
 # Task sheet (built with `rbx contest st b`).
 statements:
 - name: "statement-{lang}"
@@ -30,8 +30,8 @@ documents:
   file: "statements/info.jinja.tex"
   type: "JinjaTeX"
 vars:
-  year: 2025
-  date: "2025-06-21"
+  year: 2026
+  date: "2026-12-5"
 
 problems:
 - short_name: A
