@@ -35,7 +35,7 @@ vars:
 
 problems:
 - short_name: A
-  path: problems/atrito_temporal
+  path: problems/haquantotempo2
 - short_name: B
   path: problems/bacia2
 - short_name: C
@@ -49,7 +49,7 @@ problems:
 - short_name: G
   path: problems/grandes_momentos
 - short_name: H
-  path: problems/haquantotempo2
+  path: problems/atrito_temporal
 - short_name: I
   path: problems/indo_e_voltando
 - short_name: J
